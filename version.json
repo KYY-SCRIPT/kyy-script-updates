@@ -1,14 +1,14 @@
 {
-  "title": "Pembaruan KYY SCRIPT PRO 4.6.5",
-  "version": "4.6.5",
-  "versionCode": 269,
-  "apkUrl": "https://github.com/KYY-SCRIPT/kyy-script-updates/releases/download/v4.6.5/KYY_SCRIPT_PRO_4.6.5.apk",
+  "title": "Pembaruan KYY SCRIPT PRO 4.6.6",
+  "version": "4.6.6",
+  "versionCode": 270,
+  "apkUrl": "https://github.com/KYY-SCRIPT/kyy-script-updates/releases/download/v4.6.6/KYY_SCRIPT_PRO_4.6.6.apk",
   "releaseNotes": [
-    "perbaikan car merge"
+    "PERBAIKAN CAR MERGE"
   ],
   "updatedAt": "2026-11-15T23:14:52.751196+00:00",
   "product": "KYY_SCRIPT_PRO",
-  "sha256": "872306ffba6f4757a9cfe8e4b3ca0381c626bf3504a1daef9b3cac27aa84c121",
+  "sha256": "2154b448b77b8a3b752d0f66ce79d774730e317573759bc70ba589aab622e523",
   "mandatory": false,
   "minSupportedVersionCode": 200
 }
