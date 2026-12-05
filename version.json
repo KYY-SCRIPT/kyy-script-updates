@@ -1,14 +1,14 @@
 {
-  "title": "Pembaruan KYY SCRIPT PRO 4.6.8",
-  "version": "4.6.8",
-  "versionCode": 272,
-  "apkUrl": "https://github.com/KYY-SCRIPT/kyy-script-updates/releases/download/v4.6.8/KYY_SCRIPT_PRO_4.6.8.apk",
+  "title": "Pembaruan KYY SCRIPT PRO 4.6.9",
+  "version": "4.6.9",
+  "versionCode": 273,
+  "apkUrl": "https://github.com/KYY-SCRIPT/kyy-script-updates/releases/download/v4.6.9/KYY_SCRIPT_PRO_4.6.9.apk",
   "releaseNotes": [
-    "perbaikan bug"
+    "PERBAIKAN BUG"
   ],
   "updatedAt": "2026-11-15T23:14:52.751196+00:00",
   "product": "KYY_SCRIPT_PRO",
-  "sha256": "b5b3b041c0d246b08632522de1f11594804513a61e57487b4696bc6a94c683f8",
+  "sha256": "aa95c59ad31c54d285e22a60048d2679e4a6a53a8ed8a120a6eff7fc20fa431b",
   "mandatory": false,
   "minSupportedVersionCode": 200
 }
